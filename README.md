@@ -51,6 +51,7 @@ python array_rotation.py
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/onlywith-Aditya/DSA-Mastery/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/onlywith-Aditya/DSA-Mastery/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/onlywith-Aditya/DSA-Mastery/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/onlywith-Aditya/DSA-Mastery/tree/master/0039-combination-sum) |
@@ -109,6 +110,7 @@ python array_rotation.py
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/onlywith-Aditya/DSA-Mastery/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/onlywith-Aditya/DSA-Mastery/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/onlywith-Aditya/DSA-Mastery/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0127-word-ladder](https://github.com/onlywith-Aditya/DSA-Mastery/tree/master/0127-word-ladder) |
